@@ -1,8 +1,8 @@
 from sqlalchemy import ForeignKey, String, Integer, Float, DateTime
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 from datetime import datetime
-from .base import Base
-from .expense import Expense
+from ..models.base import Base
+
 
 class User(Base):
     __tablename__ = "users"
