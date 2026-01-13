@@ -1,7 +1,7 @@
 from sqlalchemy import ForeignKey, String, Integer, Float, DateTime
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 from datetime import datetime
-from ..models.base import Base
+from ..core.base import Base
 
 
 class User(Base):

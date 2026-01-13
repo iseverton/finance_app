@@ -1,6 +1,6 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base,sessionmaker
-from app.models.base import Base
+from app.core.base import Base
 from app.users.user import User
 from app.expenses.expense import Expense
 
