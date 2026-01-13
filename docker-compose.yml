@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:latest
+    container_name: finance_app_postgresql
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: P@55w0rd
+      POSTGRES_DB: finance_db  
+    ports:
+      - "5433:5432"
